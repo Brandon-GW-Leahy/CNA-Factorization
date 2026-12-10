@@ -117,8 +117,9 @@ $$
 Construct a breakpoint graph $H_{\partial(x)}$ on vertices $1,\ldots,k+1$. Each directed edge $(i,j)$, with $i<j$, represents the interval $[i,j-1]$ and has unit capacity and unit cost. Writing $f_{ij}$ for its flow, the balance constraints are
 
 $$
-\sum_{j>i} f_{ij}-\sum_{h<i}f_{hi}=\partial(x)_i,
-\qquad i=1,\ldots,k+1,
+\sum_{j\gt i} f_{ij}-\sum_{h\lt i}f_{hi}
+=\partial(x)_i,
+\qquad i=1,\ldots,k+1.
 $$
 
 with $0\leq f_{ij}\leq1$. Integral minimum-cost flow minimizes $\sum_{i<j}f_{ij}$ and yields an interval decomposition of $x$. NetworkX uses the opposite demand convention, so the node demand is $-\partial(x)_i$.
