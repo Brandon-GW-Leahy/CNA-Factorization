@@ -187,7 +187,7 @@ $$
 The greedy algorithm first retains a column of largest support and partitions the taxa into those containing and not containing that mutation. At each subsequent step, select a remaining column $c$ and a current piece $P$ minimizing
 
 $$
-w_c\,|\operatorname{supp}(c)\setminus P|.
+w_c\,|\mathrm{supp}(c)\setminus P|.
 $$
 
 Ties favor larger retained support, then larger original support; any remaining ties can be randomized. All entries equal to one outside the selected piece are changed to zero, and the selected piece is split according to the retained mutation. This procedure produces a binary matrix with nested or disjoint column supports.
